@@ -1,0 +1,16 @@
+**ICSM GDA94 ↔ GDA2020 transformation grid**
+
+File: `au_icsm_GDA94_GDA2020_conformal_and_distortion.tif`
+Copyright © Intergovernmental Committee on Surveying and Mapping (ICSM).
+Licensed under Creative Commons Attribution 4.0 International:
+https://creativecommons.org/licenses/by/4.0/
+
+Original copyright notice, reproduced verbatim from the file's GeoTIFF Copyright tag:
+"Derived from work by ICSM. Creative Commons Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+
+Source (ICSM original, NTv2 format):
+`GDA94_GDA2020_conformal_and_distortion.gsb` — https://github.com/icsm-au/transformation_grids
+
+Changes: converted from NTv2 to cloud-optimised GeoTIFF by the OSGeo PROJ-data project (https://github.com/OSGeo/PROJ-data, `au_icsm/`). Distributed here unmodified from PROJ-data. No changes made by Kerbfox.
+
+ICSM and the Commonwealth do not endorse Kerbfox.

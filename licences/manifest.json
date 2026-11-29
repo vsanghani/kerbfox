@@ -1,0 +1,434 @@
+{
+  "note": "Dated, unedited captures (fetched with curl from the box). Text renderings (*.txt next to an .html/.pdf/.xml of the same name) are reading aids, not snapshots, and are not listed. captured_at is the file time in AEDT (UTC+11). Captures dated 2026-11-06 for proj-data / ICSM grids are build-dependency licence captures (§0.4a note); they are not listed on any registry row's licence_snapshot_paths.",
+  "generated_at": "2026-11-06T09:29:47+11:00",
+  "snapshots": [
+    {
+      "path": "licences/2026-11-04_abs_asgs_ed3.html",
+      "source_url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026",
+      "captured_at": "2026-11-04T10:28:01+11:00",
+      "sha256": "4235f4dfbf1a539b7149be1d9627628d13b0419994ae86a8751958ccfa5c7ad5",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_abs_attributing.html",
+      "source_url": "https://www.abs.gov.au/how-cite-abs-sources",
+      "captured_at": "2026-11-04T09:53:08+11:00",
+      "sha256": "82b8a0d83135f5aaf75e066fa0e466b577aae65768543684cf3b6a4b6eb09ea0",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_abs_census_datapacks_2021_gcp.html",
+      "source_url": "https://www.abs.gov.au/census/find-census-data/datapacks?release=2021&product=GCP&geography=ALL&header=S",
+      "captured_at": "2026-11-04T10:32:11+11:00",
+      "sha256": "781f544bb96cd2505963bc86d82a37bc6902b6a6618db8b506009fe3df5f5abb",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_abs_census_product_release_guide.html",
+      "source_url": "https://www.abs.gov.au/census/guide-census-data/2021-census-product-release-guide",
+      "captured_at": "2026-11-04T10:33:00+11:00",
+      "sha256": "ef18e0baec0b6270dce6241a05cd99faa8f705b9173de799831a66307809623c",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_abs_copyright.html",
+      "source_url": "https://www.abs.gov.au/website-privacy-copyright-and-disclaimer",
+      "captured_at": "2026-11-04T09:50:48+11:00",
+      "sha256": "16d3d7c083bf64f99ff291dcd1337fc3aab099067a9db78dc336d5e6f96ad063",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_abs_datapack_CreativeCommons_Licensing_readme.txt",
+      "source_url": "https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SA1_for_VIC_short-header.zip (member CreativeCommons_Licensing_readme.txt; same file in each 2021 GCP DataPack zip checked)",
+      "captured_at": "2026-11-04T09:54:22+11:00",
+      "sha256": "93f4ff81fc5c9af1c192f6fa18469bbc326f2219b3f22830055f1e09bcc1b064",
+      "content_type": "text/plain"
+    },
+    {
+      "path": "licences/2026-11-04_adelaidemetro_copyright.html",
+      "source_url": "https://www.adelaidemetro.com.au/copyright-and-privacy",
+      "captured_at": "2026-11-04T09:54:20+11:00",
+      "sha256": "c9916a11dd6995f2bf7713975d9cb849d90fa2f2d94c68a3f92079763a1325c8",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_adelaidemetro_developer_info.html",
+      "source_url": "https://www.adelaidemetro.com.au/developer-info",
+      "captured_at": "2026-11-04T09:54:19+11:00",
+      "sha256": "af5e3eea6ba5547a02a763bfb3a28f244c29aaba55d2c09bbc615c9e9c76c845",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_adelaidemetro_gtfs_dev.html",
+      "source_url": "https://gtfs.adelaidemetro.com.au/",
+      "captured_at": "2026-11-04T09:52:53+11:00",
+      "sha256": "2623f668cceef04c47e28fd9a3672e5f7183ba3cd475d9486b57b2fd6b967bd3",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_adelaidemetro_gtfsr_swagger.yaml",
+      "source_url": "https://gtfs.adelaidemetro.com.au/ (Swagger YAML linked from the API page)",
+      "captured_at": "2026-11-04T09:53:36+11:00",
+      "sha256": "dfcf096de0dd6e08709f710360be8e18db6dbd2adfb1ff282f7ae4db901544f7",
+      "content_type": "application/yaml"
+    },
+    {
+      "path": "licences/2026-11-04_adelaidemetro_static_version.txt",
+      "source_url": "https://gtfs.adelaidemetro.com.au/v1/static/latest/version.txt",
+      "captured_at": "2026-11-04T09:53:36+11:00",
+      "sha256": "747ad1db126a954a4c23ad79aa71eef66768ece8f664d810921017c812f5acaf",
+      "content_type": "text/plain"
+    },
+    {
+      "path": "licences/2026-11-04_cc_by_3_0_au_legalcode.html",
+      "source_url": "https://creativecommons.org/licenses/by/3.0/au/legalcode",
+      "captured_at": "2026-11-04T09:52:54+11:00",
+      "sha256": "26b72ae865df7f53168b573db79b820dd9e94a40d17c198cdbdac996a86e205c",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_cc_by_4_0_legalcode.html",
+      "source_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "captured_at": "2026-11-04T09:52:54+11:00",
+      "sha256": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datagovau_pkg_nbn.html",
+      "source_url": "https://data.gov.au/data/dataset/national-broadband-network",
+      "captured_at": "2026-11-04T09:52:54+11:00",
+      "sha256": "9ba1ebcf4c0b834f16dcc6cbd673c19bc1b6659ad08b20ac9f1edd939008f660",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datasa_pkg_gtfs.html",
+      "source_url": "https://data.sa.gov.au/data/dataset/https-gtfs-adelaidemetro-com-au",
+      "captured_at": "2026-11-04T09:52:53+11:00",
+      "sha256": "0f08b0fbad3f471a4202103bc729dd495027d3aa4476376d79af80d786e9b8cf",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datasa_pkg_median.html",
+      "source_url": "https://data.sa.gov.au/data/dataset/metro-median-house-sales",
+      "captured_at": "2026-11-04T09:51:43+11:00",
+      "sha256": "cf9dfa678ac0f75f7ae104c7d8bc594a90a052cb84444820217c83b9ae93690f",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datasa_pkg_pdc_overlays.html",
+      "source_url": "https://data.sa.gov.au/data/dataset/planning-and-design-code-overlays",
+      "captured_at": "2026-11-04T09:53:35+11:00",
+      "sha256": "75fb5c530ddb7c84da638e4fc03ca9a9227999d9c7eb18e29c60936d5495b3b5",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datasa_pkg_pdc_zones.html",
+      "source_url": "https://data.sa.gov.au/data/dataset/planning-and-design-code-zones",
+      "captured_at": "2026-11-04T09:52:48+11:00",
+      "sha256": "009cdeac397bae3e9a74be303afa21efff3e8d9c8978fdc97a7cb89e162a7fc9",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datasa_pkg_rent.html",
+      "source_url": "https://data.sa.gov.au/data/dataset/private-rent-report",
+      "captured_at": "2026-11-04T09:53:33+11:00",
+      "sha256": "6a0b639489b66f03dfd1fee04968b22bc811cb63c6808f9ac9cfb397a1d4d54e",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datasa_pkg_roads.html",
+      "source_url": "https://data.sa.gov.au/data/dataset/roads",
+      "captured_at": "2026-11-04T09:52:46+11:00",
+      "sha256": "6186e427890d6a866dfde250e5532aec8baae458be0c287756da3294e64695db",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datasa_pkg_school_zones_high.html",
+      "source_url": "https://data.sa.gov.au/data/dataset/school-zones-for-south-australian-govt-high-schools",
+      "captured_at": "2026-11-04T09:53:36+11:00",
+      "sha256": "a849a25c99cdeab9abc5e171169134f75d0baa11fa8662088a9bfa764e7b72a4",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datasa_pkg_school_zones_primary.html",
+      "source_url": "https://data.sa.gov.au/data/dataset/school-zones-for-south-australian-govt-primary-schools",
+      "captured_at": "2026-11-04T09:52:51+11:00",
+      "sha256": "d808cab3bf4a9b6290f4e01addbfa926d471e30ccfc8efc24ce89d1bdf602eca",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datavic_copyright.html",
+      "source_url": "https://www.data.vic.gov.au/copyright-3",
+      "captured_at": "2026-11-04T09:53:11+11:00",
+      "sha256": "19187a114271d83b571563b1e604f13d8ad6a8de80147c8de639d7d07c71d61e",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datavic_pkg_bpa.html",
+      "source_url": "https://discover.data.vic.gov.au/dataset/designated-bushfire-prone-area-bpa",
+      "captured_at": "2026-11-04T09:50:59+11:00",
+      "sha256": "d7c29b388472c1369d1be5aba9c00dc7449fb712a5498978b1e3b9d2a840630d",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datavic_pkg_flood2022.html",
+      "source_url": "https://discover.data.vic.gov.au/dataset/victorian-flood-history-october-2022-event-public",
+      "captured_at": "2026-11-04T09:51:00+11:00",
+      "sha256": "c28ceb08ccfde224c5f917fc0eeb7a091a2aa75e750d2c74bde990d9bc00eb1c",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datavic_pkg_gtfs.html",
+      "source_url": "https://discover.data.vic.gov.au/dataset/gtfs-schedule",
+      "captured_at": "2026-11-04T09:50:54+11:00",
+      "sha256": "5d06a275491a1636c9ddcbdf33c0684bc7180f9b951875c326da4196b7c34c2c",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datavic_pkg_plan_overlay.html",
+      "source_url": "https://discover.data.vic.gov.au/dataset/vicmap-planning-planning-scheme-overlay-polygon",
+      "captured_at": "2026-11-04T09:50:58+11:00",
+      "sha256": "6ad5b899744191472d2f4826f833a42bc7c5c7b86848484f220095d52ccfd8b3",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datavic_pkg_plan_zone.html",
+      "source_url": "https://discover.data.vic.gov.au/dataset/vicmap-planning-planning-scheme-zone-polygon",
+      "captured_at": "2026-11-04T09:50:57+11:00",
+      "sha256": "7e2e65e23d01c7e40249c1ffca249080a95b4b1044fed26d03c7ffc56977c8cd",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datavic_pkg_rents.html",
+      "source_url": "https://discover.data.vic.gov.au/dataset/rental-report-quarterly-moving-annual-rents-by-suburb",
+      "captured_at": "2026-11-04T10:28:00+11:00",
+      "sha256": "4381a0fa32d3d229455e7a3d75a8fbf78839a655e8039c327ee61588d2e7302f",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datavic_pkg_school_locations.html",
+      "source_url": "https://discover.data.vic.gov.au/dataset/school-locations-2026",
+      "captured_at": "2026-11-04T09:51:01+11:00",
+      "sha256": "67fa5edb6d0e1bb319b0d8816a17f9525d5168e6de30e7fa2039e5f6fa429c87",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datavic_pkg_school_zones_2026.html",
+      "source_url": "https://discover.data.vic.gov.au/dataset/victorian-government-school-zones-2026",
+      "captured_at": "2026-11-04T09:51:02+11:00",
+      "sha256": "4f5c86191f42831b5630341e22333b9083e2b544be99b2195c11397235853927",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datavic_pkg_school_zones_2027.html",
+      "source_url": "https://discover.data.vic.gov.au/dataset/victorian-government-school-zones-2027",
+      "captured_at": "2026-11-04T09:51:03+11:00",
+      "sha256": "2fad4428c6b7aa526c9cd5d072d83de08e8573b591082f2fb7c308d65f237bc6",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datavic_pkg_tr_road.html",
+      "source_url": "https://discover.data.vic.gov.au/dataset/vicmap-transport-road-line",
+      "captured_at": "2026-11-04T09:50:56+11:00",
+      "sha256": "02c6563243ca84a8c4b51c90d3c799e2fe3bbbf43c7df96b478e3738432bd928",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_datavic_pkg_vpsr.html",
+      "source_url": "https://discover.data.vic.gov.au/dataset/victorian-property-sales-report-median-house-by-suburb-time-series",
+      "captured_at": "2026-11-04T09:50:52+11:00",
+      "sha256": "bdb8490173f188b1af1282967cd2957e243f5bfdcc5535e1cf51af46d2f693f0",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_dffh_copyright.html",
+      "source_url": "https://www.dffh.vic.gov.au/copyright",
+      "captured_at": "2026-11-04T09:51:07+11:00",
+      "sha256": "55664652110630ef6fd614288660de1376f2bd53cf86504df51efac890376acc",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_dffh_rental_report.html",
+      "source_url": "https://www.dffh.vic.gov.au/publications/rental-report",
+      "captured_at": "2026-11-04T09:51:06+11:00",
+      "sha256": "25ac4d1ab66844550803e2c4917853a40c9400fe863e2bf195a7e454b8ca3f45",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_land_vic_sales_stats.html",
+      "source_url": "https://www.land.vic.gov.au/valuations/resources-and-reports/property-sales-statistics",
+      "captured_at": "2026-11-04T09:51:05+11:00",
+      "sha256": "59d1863401f1914d27fc836343e39190fab59138b83e94133bc6ff94e4947187",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_land_vic_spatial_licensing.html",
+      "source_url": "https://www.land.vic.gov.au/maps-and-spatial/spatial-data/how-to-access-spatial-data/licensing",
+      "captured_at": "2026-11-04T09:53:14+11:00",
+      "sha256": "60534a6d1b792edc1689734fb523a0f0093cbfa6b9e643719d3f22a38da274b0",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_location_sa_metadata_pdcode_overlays.html",
+      "source_url": "http://lms.dit.sa.gov.au/LMSReports/ReportMetadata.aspx?p_no=2543&pu=y",
+      "captured_at": "2026-11-04T10:03:17+11:00",
+      "sha256": "96369d4080456dd8a7b1fc3101e63095fe08b8b8015f1dd9feb0e1506b871638",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_location_sa_metadata_pdcode_zones.html",
+      "source_url": "http://lms.dit.sa.gov.au/LMSReports/ReportMetadata.aspx?p_no=2545&pu=y",
+      "captured_at": "2026-11-04T10:03:15+11:00",
+      "sha256": "69c5b367432d4526271611003177fb7b75d8e97aa9a4f8c84a9aea8bcca50653",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_opendata_transport_vic_gtfs.html",
+      "source_url": "https://opendata.transport.vic.gov.au/dataset/gtfs-schedule",
+      "captured_at": "2026-11-04T09:54:22+11:00",
+      "sha256": "f6b34660913713df57c28dcc6f1cbb118711dbf14caad83e296446bb2017d051",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_plansa_faq_flood_hazard_overlays.pdf",
+      "source_url": "https://plan.sa.gov.au/__data/assets/pdf_file/0013/1002370/FAQ_-_Understanding_the_flood_hazard_overlays_in_the_Planning_and_Design_Code.pdf",
+      "captured_at": "2026-11-04T10:16:39+11:00",
+      "sha256": "173d865eb22c27fc5c1f18ec37f6fbbf56693e207a389d19988321c9a7cf76dd",
+      "content_type": "application/pdf"
+    },
+    {
+      "path": "licences/2026-11-04_plansa_flood_hazard_brochure.pdf",
+      "source_url": "https://plan.sa.gov.au/__data/assets/pdf_file/0020/1002368/Flood_hazard_mapping_and_assessment_project_-_Brochure.pdf",
+      "captured_at": "2026-11-04T10:16:42+11:00",
+      "sha256": "76ed0ce8d66a8d9bdf630c1de7cbea6910f13b635472639bc607b668e0a01b21",
+      "content_type": "application/pdf"
+    },
+    {
+      "path": "licences/2026-11-04_sa_dhud_pdcode_overlays_zip_License.txt",
+      "source_url": "https://www.dptiapps.com.au/dataportal/PDCodeOverlays_shp.zip (member License.txt)",
+      "captured_at": "2026-11-04T09:54:22+11:00",
+      "sha256": "cafe4b8bee8240108e8f34b37fc861eb40fec530d94440c7eb688a263946d8c0",
+      "content_type": "text/plain"
+    },
+    {
+      "path": "licences/2026-11-04_sa_dhud_pdcode_zones_zip_License.txt",
+      "source_url": "https://www.dptiapps.com.au/dataportal/PDCodeZones_shp.zip (member License.txt)",
+      "captured_at": "2026-11-04T09:54:22+11:00",
+      "sha256": "cafe4b8bee8240108e8f34b37fc861eb40fec530d94440c7eb688a263946d8c0",
+      "content_type": "text/plain"
+    },
+    {
+      "path": "licences/2026-11-04_sa_dit_roads_zip_License.txt",
+      "source_url": "https://www.dptiapps.com.au/dataportal/Roads_shp.zip (member License.txt)",
+      "captured_at": "2026-11-04T09:54:22+11:00",
+      "sha256": "cafe4b8bee8240108e8f34b37fc861eb40fec530d94440c7eb688a263946d8c0",
+      "content_type": "text/plain"
+    },
+    {
+      "path": "licences/2026-11-04_sa_private_rent_report_2026-06.xlsx",
+      "source_url": "https://data.sa.gov.au/data/dataset/8eb97a72-9919-448b-8de6-fc1530b3f7ec/resource/b4aa86f1-7efa-4690-9793-bd36df97ad29/download/private-rental-report-2026-06.xlsx",
+      "captured_at": "2026-11-04T10:29:18+11:00",
+      "sha256": "9ed02e20fe38a40827246501f3ee9a26111d8a8cf32b90b2b8ec15e8c7d9a20e",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "path": "licences/2026-11-04_vic_emap_flood_obs_area_layer.html",
+      "source_url": "https://emapdev.ffm.vic.gov.au/arcgis/rest/services/Incidents_Water/MapServer/2",
+      "captured_at": "2026-11-04T10:17:56+11:00",
+      "sha256": "4847ed31e72b7482055d8a8fb1522d2265688ec77e2b440498c74d9017a304c2",
+      "content_type": "text/html"
+    },
+    {
+      "path": "licences/2026-11-04_vic_emap_flood_obs_area_layer.json",
+      "source_url": "https://emapdev.ffm.vic.gov.au/arcgis/rest/services/Incidents_Water/MapServer/2?f=json",
+      "captured_at": "2026-11-04T10:17:55+11:00",
+      "sha256": "aaf31914707783a619fb0a9936922e9d912a291a2a05b43c1d5e319e0e60b47d",
+      "content_type": "application/json"
+    },
+    {
+      "path": "licences/2026-11-04_vic_flood_history_metashare_iso19139.xml",
+      "source_url": "https://metashare.maps.vic.gov.au/geonetwork/srv/api/records/452de6fa-b55b-478f-94be-09c99f7e9989/formatters/xml",
+      "captured_at": "2026-11-04T10:17:28+11:00",
+      "sha256": "980b31b9561b3329aabdc47ca8cb375b9659cf194056d781d5c73eb473868613",
+      "content_type": "application/xml"
+    },
+    {
+      "path": "licences/2026-11-06_proj_data_README.DATA",
+      "source_url": "https://raw.githubusercontent.com/OSGeo/PROJ-data/master/README.DATA",
+      "content_type": "text/plain",
+      "sha256": "6994794a733e565a623d654d415ad2d2d474260c1861cdfbeaae6ae6e3e92b84",
+      "captured_at": "2026-11-06T09:23:00+11:00"
+    },
+    {
+      "path": "licences/2026-11-06_proj_data_copyright_and_licenses.csv",
+      "source_url": "https://raw.githubusercontent.com/OSGeo/PROJ-data/master/copyright_and_licenses.csv",
+      "content_type": "text/csv",
+      "sha256": "1222fbfae2ad0033876e744d29ee40287ae6fd1f48a943fdde3c2a556b1d2379",
+      "captured_at": "2026-11-06T09:23:00+11:00"
+    },
+    {
+      "path": "licences/2026-11-06_proj_data_au_icsm_README.txt",
+      "source_url": "https://cdn.proj.org/au_icsm_README.txt",
+      "content_type": "text/plain",
+      "sha256": "f97dad940d281b3171e36cd8d1f1b88374b7068c5d78c0d5da48c5da9dc2ec7c",
+      "captured_at": "2026-11-06T09:23:00+11:00"
+    },
+    {
+      "path": "licences/2026-11-06_proj_data_au_ga_README.txt",
+      "source_url": "https://cdn.proj.org/au_ga_README.txt",
+      "content_type": "text/plain",
+      "sha256": "82b411bb563187a5ac2c6ba6c2755a6277b6ab17841d56c91e60c6a163e0fc50",
+      "captured_at": "2026-11-06T09:23:00+11:00"
+    },
+    {
+      "path": "licences/2026-11-06_icsm_transformation_grids_licence.txt",
+      "source_url": "https://raw.githubusercontent.com/icsm-au/transformation_grids/master/licence.txt",
+      "content_type": "text/plain",
+      "sha256": "af5315f768e0e76fbbd6bee7ac044ebddfc2b6ac7dc5aade8eb38383c35f18ca",
+      "captured_at": "2026-11-06T09:23:00+11:00"
+    },
+    {
+      "path": "licences/2026-11-06_icsm_transformation_grids_README.md",
+      "source_url": "https://raw.githubusercontent.com/icsm-au/transformation_grids/master/README.md",
+      "content_type": "text/markdown",
+      "sha256": "5178ecac12c5a86218956f05281449389e94c9d1ccc3623590b9d9666ab155c1",
+      "captured_at": "2026-11-06T09:23:00+11:00"
+    },
+    {
+      "path": "licences/2026-11-06_au_icsm_GDA94_GDA2020_conformal_and_distortion_tif_Copyright.txt",
+      "source_url": "https://cdn.proj.org/au_icsm_GDA94_GDA2020_conformal_and_distortion.tif (TIFFTAG_Copyright ASCII tag, extracted byte-for-byte from the GeoTIFF)",
+      "content_type": "text/plain",
+      "sha256": "d19daad23dceb571b34b6c045a96c3fbed1b2b8487dd0db09629be91b01ef491",
+      "captured_at": "2026-11-06T09:23:00+11:00"
+    },
+    {
+      "path": "licences/2026-11-06_cc_by_4_0_legalcode.txt",
+      "source_url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+      "content_type": "text/plain",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "captured_at": "2026-11-06T09:23:00+11:00"
+    },
+    {
+      "path": "licences/2026-11-06_proj_COPYING.txt",
+      "source_url": "https://raw.githubusercontent.com/OSGeo/PROJ/master/COPYING",
+      "captured_at": "2026-11-06T09:29:22+11:00",
+      "sha256": "6a8f30793e877d32e3f88b972f0970a051a3b5a26cd057d3993cb51e21c43319",
+      "content_type": "text/plain"
+    },
+    {
+      "path": "licences/2026-11-06_proj_data_master_commit_api.json",
+      "source_url": "https://api.github.com/repos/OSGeo/PROJ-data/commits/master",
+      "captured_at": "2026-11-06T09:29:47+11:00",
+      "sha256": "b51a45275f35f9db1e97f25ab1f8bccfc0df5334eba766d01b2edd125bfffeee",
+      "content_type": "application/json"
+    },
+    {
+      "path": "licences/2026-11-30_au_icsm_GDA94_GDA2020_conformal_and_distortion_tif_Copyright_rawgithub.txt",
+      "source_url": "https://raw.githubusercontent.com/OSGeo/PROJ-data/cdab44864a36a9f3c3e90a36637c5d8a86e624c6/au_icsm/au_icsm_GDA94_GDA2020_conformal_and_distortion.tif (TIFFTAG_Copyright ASCII tag, extracted byte-for-byte from the GeoTIFF; grid sha256 89bb9e5c55a714c8925ddc134bf4c191be8df2607b229a05efb778f5f6166ee0)",
+      "content_type": "text/plain",
+      "sha256": "d19daad23dceb571b34b6c045a96c3fbed1b2b8487dd0db09629be91b01ef491",
+      "captured_at": "2026-11-30T07:35:05+11:00",
+      "supersedes": "licences/2026-11-06_au_icsm_GDA94_GDA2020_conformal_and_distortion_tif_Copyright.txt (source of record moved from cdn.proj.org to raw GitHub at the pinned PROJ-data commit; content byte-identical)"
+    }
+  ]
+}

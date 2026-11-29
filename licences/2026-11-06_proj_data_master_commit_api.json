@@ -1,0 +1,101 @@
+{
+  "sha": "cdab44864a36a9f3c3e90a36637c5d8a86e624c6",
+  "node_id": "C_kwDODZ21F9oAKGNkYWI0NDg2NGEzNmE5ZjNjM2U5MGEzNjYzN2M1ZDhhODZlNjI0YzY",
+  "commit": {
+    "author": {
+      "name": "Kristian Evers",
+      "email": "kristian@evers.dev",
+      "date": "2026-09-15T11:32:48Z"
+    },
+    "committer": {
+      "name": "Kristian Evers",
+      "email": "kristian@evers.dev",
+      "date": "2026-09-15T11:32:48Z"
+    },
+    "message": "Bump version number for 1.25 release",
+    "tree": {
+      "sha": "e136b8cb3b909efdb482f44b27463867e3ec226c",
+      "url": "https://api.github.com/repos/OSGeo/PROJ-data/git/trees/e136b8cb3b909efdb482f44b27463867e3ec226c"
+    },
+    "url": "https://api.github.com/repos/OSGeo/PROJ-data/git/commits/cdab44864a36a9f3c3e90a36637c5d8a86e624c6",
+    "comment_count": 0,
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "url": "https://api.github.com/repos/OSGeo/PROJ-data/commits/cdab44864a36a9f3c3e90a36637c5d8a86e624c6",
+  "html_url": "https://github.com/OSGeo/PROJ-data/commit/cdab44864a36a9f3c3e90a36637c5d8a86e624c6",
+  "comments_url": "https://api.github.com/repos/OSGeo/PROJ-data/commits/cdab44864a36a9f3c3e90a36637c5d8a86e624c6/comments",
+  "author": {
+    "login": "kbevers",
+    "id": 13132571,
+    "node_id": "MDQ6VXNlcjEzMTMyNTcx",
+    "avatar_url": "https://avatars.githubusercontent.com/u/13132571?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/kbevers",
+    "html_url": "https://github.com/kbevers",
+    "followers_url": "https://api.github.com/users/kbevers/followers",
+    "following_url": "https://api.github.com/users/kbevers/following{/other_user}",
+    "gists_url": "https://api.github.com/users/kbevers/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/kbevers/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/kbevers/subscriptions",
+    "organizations_url": "https://api.github.com/users/kbevers/orgs",
+    "repos_url": "https://api.github.com/users/kbevers/repos",
+    "events_url": "https://api.github.com/users/kbevers/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/kbevers/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "kbevers",
+    "id": 13132571,
+    "node_id": "MDQ6VXNlcjEzMTMyNTcx",
+    "avatar_url": "https://avatars.githubusercontent.com/u/13132571?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/kbevers",
+    "html_url": "https://github.com/kbevers",
+    "followers_url": "https://api.github.com/users/kbevers/followers",
+    "following_url": "https://api.github.com/users/kbevers/following{/other_user}",
+    "gists_url": "https://api.github.com/users/kbevers/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/kbevers/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/kbevers/subscriptions",
+    "organizations_url": "https://api.github.com/users/kbevers/orgs",
+    "repos_url": "https://api.github.com/users/kbevers/repos",
+    "events_url": "https://api.github.com/users/kbevers/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/kbevers/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "980470d164646c5ea485f11351e4f33416902e67",
+      "url": "https://api.github.com/repos/OSGeo/PROJ-data/commits/980470d164646c5ea485f11351e4f33416902e67",
+      "html_url": "https://github.com/OSGeo/PROJ-data/commit/980470d164646c5ea485f11351e4f33416902e67"
+    }
+  ],
+  "stats": {
+    "total": 2,
+    "additions": 1,
+    "deletions": 1
+  },
+  "files": [
+    {
+      "sha": "73072aeb4d5b1007676b809b4dc2d77b4513001f",
+      "filename": "CMakeLists.txt",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/OSGeo/PROJ-data/blob/cdab44864a36a9f3c3e90a36637c5d8a86e624c6/CMakeLists.txt",
+      "raw_url": "https://github.com/OSGeo/PROJ-data/raw/cdab44864a36a9f3c3e90a36637c5d8a86e624c6/CMakeLists.txt",
+      "contents_url": "https://api.github.com/repos/OSGeo/PROJ-data/contents/CMakeLists.txt?ref=cdab44864a36a9f3c3e90a36637c5d8a86e624c6",
+      "patch": "@@ -4,7 +4,7 @@ cmake_minimum_required(VERSION 3.16)\n \n project(PROJ_DATA)\n set(PROJ_DATA_VERSION_MAJOR 1)\n-set(PROJ_DATA_VERSION_MINOR 25RC1)\n+set(PROJ_DATA_VERSION_MINOR 25)\n \n set(CPACK_SOURCE_GENERATOR \"TGZ;ZIP\")\n set(CPACK_INCLUDE_TOPLEVEL_DIRECTORY 0)"
+    }
+  ]
+}

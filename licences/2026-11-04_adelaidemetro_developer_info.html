@@ -1,0 +1,1407 @@
+<!doctype html>
+<html lang="en">
+    
+<head>
+    
+
+
+    
+    
+
+
+
+
+<script>
+    window.ADLMetro_Globals = {
+        stopsUrl: "https://www.adelaidemetro.com.au/stops",
+        routesUrl: "https://www.adelaidemetro.com.au/routes",
+        nextServiceUrl: "https://www.adelaidemetro.com.au/plan-a-trip/next-service",
+        serviceUpdatesUrl: "https://www.adelaidemetro.com.au/plan-a-trip/disruptions",
+        fbRoutesCollection: "diat~sp-adl-metro-routes",
+        fbSiteCollection: "diat~sp-adl-metro",
+        fbDisruptionsCollection: "diat~sp-adl-metro-disruptions"
+    }
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+<title>Developer information - Adelaide Metro</title>
+
+
+<!-- Misc Metadata -->
+<meta charset="utf-8">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+<!-- Custom Metadata -->
+
+<!-- Page //-->
+
+<!-- SEO //-->
+<meta name="description" content="" />
+<meta name="faqs-metadata" content="" />
+
+
+
+<!-- Global Default Metadata -->
+<meta name="dcterms.title"      content="Developer information">
+<meta name="dcterms.creator"    content="Adelaide Metro">
+<meta name="dcterms.created"    content="2021-01-18T16:46:47+10:30">
+<meta name="dcterms.modified"   content="2026-05-29T16:08:13+09:30">
+<meta name="dcterms.issued"     content="2026-05-29T16:08:11+09:30">
+<meta name="dcterms.format"     content="HTML">
+<meta name="dcterms.identifier" content="https://www.adelaidemetro.com.au/developer-info">
+
+<!-- Google+ Schema.org Data | https://developers.google.com/+/web/snippet/article-rendering -->
+<meta itemprop="name" content="Developer information" />
+<meta itemprop="image" content="" />
+
+<!-- Twitter Card Data | https://dev.twitter.com/cards/types/summary -->
+<meta name="twitter:card" content="summary" />
+<!--meta name="twitter:site" content="@{ENTER TWITTER USERNAME HERE}" /-->
+<meta name="twitter:title" content="Developer information" />
+<meta name="twitter:description" content="" />
+<meta name="twitter:image" content="" />
+
+<!-- Open Graph Data | http://ogp.me/ -->
+<meta property="og:title" content="Developer information" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.adelaidemetro.com.au/developer-info" />
+<meta property="og:image" content="" />
+<meta property="og:description" content=" &nbsp;" />
+<meta property="og:site_name" content="Adelaide Metro" />
+<meta property="article:published_time" content="2026-05-29T16:08:11+09:30" />
+<meta property="article:modified_time" content="2026-05-29T16:08:13+09:30" />
+<meta property="article:tag" content="" />
+
+<meta name="theme-color" content="#fafafa">
+
+<!-- Layout Custom Metadata-->
+
+
+
+
+<!-- CSS -->
+<link rel="stylesheet" href="https://www.adelaidemetro.com.au/__data/assets/git_bridge/0005/813659/styles/main.css?h=328d605d">
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Quicksand:300,500&amp;display=swap" rel="stylesheet">
+
+<!-- Favicons -->
+<link rel="shortcut icon" href="https://www.adelaidemetro.com.au/__data/assets/image/0005/813623/favicon-2.png">
+
+
+    
+<link href="https://www.adelaidemetro.com.au/__data/assets/css_file/0009/829386/style-overrides.css" rel="stylesheet">
+
+
+
+
+
+
+
+
+
+
+
+<!-- Voicebox Tracking -->
+<script>
+  (function () {
+    var hostname = window.location.hostname;
+    var domain = /^(localhost|(?:[0-9]{1,3}\.){3}[0-9]{1,3})/.test(hostname)
+      ? "adelaidemetro.com.au"
+      : hostname.replace(/^www\./, "");
+    var apiBase = "https://api.voicebox.dit.sa.gov.au";
+    var sessionId =
+      sessionStorage.getItem("vb_sid") || Math.random().toString(36).slice(2);
+    sessionStorage.setItem("vb_sid", sessionId);
+
+    function sanitiseUrl(url) {
+      return url.replace(window.location.host, domain);
+    }
+
+    function track(eventType, extra) {
+      fetch(apiBase + "/api/track", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(
+          Object.assign(
+            {
+              domain: domain,
+              session_id: sessionId,
+              event_type: eventType,
+              url: sanitiseUrl(window.location.href),
+              referrer: sanitiseUrl(document.referrer),
+              browser_info: {
+                userAgent: navigator.userAgent,
+                language: navigator.language,
+              },
+            },
+            extra
+          )
+        ),
+      }).catch(function () {});
+    }
+
+    track("pageview");
+
+    document.addEventListener("click", function (e) {
+      var el = e.target.closest("a, button, [data-track]");
+      if (el)
+        track("click", {
+          element_selector:
+            el.tagName.toLowerCase() + (el.id ? "#" + el.id : ""),
+        });
+    });
+
+    window.submitVoiceboxFeedback = function (rating, comment) {
+      return fetch(apiBase + "/api/feedback", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          domain: domain,
+          session_id: sessionId,
+          rating: rating,
+          comment: comment,
+          url: sanitiseUrl(window.location.href),
+          referrer: sanitiseUrl(document.referrer),
+          browser_info: {
+            userAgent: navigator.userAgent,
+            language: navigator.language,
+          },
+        }),
+      });
+    };
+  })();
+</script>
+
+
+
+
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PWZL6BL');</script>
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PWZL6BL"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager -->
+
+
+
+    
+
+<!--
+  Running Squiz Matrix
+  Developed by Squiz - http://www.squiz.net
+  Squiz, Squiz Matrix, MySource, MySource Matrix and Squiz.net are registered Trademarks of Squiz Pty Ltd
+  Page generated: 04 November 2026 09:20:41
+-->
+
+
+</head>
+
+<body class="inside " >
+    
+    <!-- Header start -->
+    <div 
+    id="alert-banner-component"
+    data-alert-listing="https://www.adelaidemetro.com.au/metro/api/alerts-api"
+></div>
+<div class="menu-nav-wrapper">
+    
+
+
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--noindex-->
+
+<!-- @@ Nav Main @@-->
+<div class="main-menu" aria-labelledby="main-menu">
+    <div class="main-menu__mobi-options">
+        <button class="hamburger-toggle--close"><span class="sr-only">Close</span></button>
+    </div>    
+    <ul class="main-menu__lvl1"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/home">Home</a></li>  
+                    <li class="">
+                        <button class="main-menu__mobi-btn " aria-haspopup="true" aria-expanded="false" aria-controls="menu-item-813663"><a tabindex="0" href="https://www.adelaidemetro.com.au/plan-a-trip"><span>Plan a trip</span></a></button>
+                        <div class="no-link" tabindex="0"><span>Plan a trip</span></div>
+                        
+                <div class="main-menu__lvl1-content" aria-labelledby="menu-item-813663">
+                  <div class="main-menu__content-wrapper">
+                    <div class="main-menu__items">
+                    
+                <ul class="main-menu__lvl2"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/plan-a-trip"><span>Plan a trip overview</span></a></li>
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/plan-a-trip/next-service"><span>My next service</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/plan-a-trip/plan-my-journey"><span>Plan my journey</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/plan-a-trip/events"><span>Events</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    <button class="main-menu__mobi-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu-item-817045"><a tabindex="0" href="https://www.adelaidemetro.com.au/plan-a-trip/visiting-adelaide"><span>Visiting Adelaide</span></a></button>
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/plan-a-trip/visiting-adelaide"><span>Visiting Adelaide</span></a>
+                    
+                <ul class="main-menu__lvl3" aria-labelledby="menu-item-817045"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/plan-a-trip/visiting-adelaide"><span>Visiting Adelaide overview</span></a></li>
+                <li>
+                    <a href="https://www.adelaidemetro.com.au/plan-a-trip/visiting-adelaide/adelaide-airport-bus"><span>Airport bus  </span></a>
+                </li>
+                
+            
+                
+                <li>
+                    <a href="https://www.adelaidemetro.com.au/plan-a-trip/visiting-adelaide/where-to-go-in-adelaide"><span>Where to go in Adelaide</span></a>
+                </li>
+                </ul>
+            
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/plan-a-trip/transport-to-adelaide-oval"><span>Adelaide Oval</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    <button class="main-menu__mobi-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu-item-816852"><a tabindex="0" href="https://www.adelaidemetro.com.au/plan-a-trip/free-and-special-transport"><span>Free and special services</span></a></button>
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/plan-a-trip/free-and-special-transport"><span>Free and special services</span></a>
+                    
+                <ul class="main-menu__lvl3" aria-labelledby="menu-item-816852"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/plan-a-trip/free-and-special-transport"><span>Free and special services overview</span></a></li>
+                <li>
+                    <a href="https://www.adelaidemetro.com.au/plan-a-trip/free-and-special-transport/city-connector"><span>City connector</span></a>
+                </li>
+                </ul>
+            
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/plan-a-trip/regional-services"><span>Regional services</span></a>
+                    
+                </li>
+                </ul>
+            
+                    </div>
+                  </div>
+                </div>
+            
+                    </li>
+            
+                    <li class="">
+                        <button class="main-menu__mobi-btn " aria-haspopup="true" aria-expanded="false" aria-controls="menu-item-1477183"><a tabindex="0" href="https://www.adelaidemetro.com.au/routes-and-schedules"><span>Routes and schedules</span></a></button>
+                        <div class="no-link" tabindex="0"><span>Routes and schedules</span></div>
+                        
+                <div class="main-menu__lvl1-content" aria-labelledby="menu-item-1477183">
+                  <div class="main-menu__content-wrapper">
+                    <div class="main-menu__items">
+                    
+                <ul class="main-menu__lvl2"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/routes-and-schedules"><span>Routes and schedules overview</span></a></li>
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/routes-and-schedules/timetables"><span>Timetables</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/routes-and-schedules/network-maps"><span>Network maps</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    <button class="main-menu__mobi-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu-item-816998"><a tabindex="0" href="https://www.adelaidemetro.com.au/routes-and-schedules/disruptions"><span>Service disruptions</span></a></button>
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/routes-and-schedules/disruptions"><span>Service disruptions</span></a>
+                    
+                <ul class="main-menu__lvl3" aria-labelledby="menu-item-816998"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/routes-and-schedules/disruptions"><span>Service disruptions overview</span></a></li>
+                <li>
+                    <a href="https://www.adelaidemetro.com.au/routes-and-schedules/disruptions/closures-and-maintenance"><span>Planned closures and maintenance</span></a>
+                </li>
+                </ul>
+            
+                </li>
+                </ul>
+            
+                    </div>
+                  </div>
+                </div>
+            
+                    </li>
+            
+                    <li class="">
+                        <button class="main-menu__mobi-btn " aria-haspopup="true" aria-expanded="false" aria-controls="menu-item-817049"><a tabindex="0" href="https://www.adelaidemetro.com.au/fares-and-passes"><span>Fares and passes</span></a></button>
+                        <div class="no-link" tabindex="0"><span>Fares and passes</span></div>
+                        
+                <div class="main-menu__lvl1-content" aria-labelledby="menu-item-817049">
+                  <div class="main-menu__content-wrapper">
+                    <div class="main-menu__items">
+                    
+                <ul class="main-menu__lvl2"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/fares-and-passes"><span>Fares and passes overview</span></a></li>
+                <li>
+                    <button class="main-menu__mobi-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu-item-1000430"><a tabindex="0" href="https://www.adelaidemetro.com.au/fares-and-passes/adelaide-metro-fares"><span>Fares</span></a></button>
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/fares-and-passes/adelaide-metro-fares"><span>Fares</span></a>
+                    
+                <ul class="main-menu__lvl3" aria-labelledby="menu-item-1000430"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/fares-and-passes/adelaide-metro-fares"><span>Fares overview</span></a></li>
+                <li>
+                    <a href="https://www.adelaidemetro.com.au/fares-and-passes/adelaide-metro-fares/savings-estimator"><span>Savings estimator</span></a>
+                </li>
+                </ul>
+            
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/fares-and-passes/buy-and-go"><span>Buy &amp; Go</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/fares-and-passes/tap-and-pay"><span>Tap and Pay </span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    <button class="main-menu__mobi-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu-item-826185"><a tabindex="0" href="https://www.adelaidemetro.com.au/fares-and-passes/metrocard"><span>metroCARD</span></a></button>
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/fares-and-passes/metrocard"><span>metroCARD</span></a>
+                    
+                <ul class="main-menu__lvl3" aria-labelledby="menu-item-826185"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/fares-and-passes/metrocard"><span>metroCARD overview</span></a></li>
+                <li>
+                    <a href="https://www.adelaidemetro.com.au/fares-and-passes/metrocard/concession"><span>Concession</span></a>
+                </li>
+                
+            
+                
+                <li>
+                    <a href="https://www.adelaidemetro.com.au/fares-and-passes/metrocard/student"><span>Student</span></a>
+                </li>
+                </ul>
+            
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/fares-and-passes/find-where-to-buy-or-recharge"><span>Find where to buy or recharge</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/fares-and-passes/seniors-card"><span>Seniors Card</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/fares-and-passes/group-bookings"><span>Group bookings</span></a>
+                    
+                </li>
+                </ul>
+            
+                    </div>
+                  </div>
+                </div>
+            
+                    </li>
+            
+                    <li class="">
+                        <button class="main-menu__mobi-btn " aria-haspopup="true" aria-expanded="false" aria-controls="menu-item-813685"><a tabindex="0" href="https://www.adelaidemetro.com.au/how-to-use-public-transport"><span>How to use public transport</span></a></button>
+                        <div class="no-link" tabindex="0"><span>How to use public transport</span></div>
+                        
+                <div class="main-menu__lvl1-content" aria-labelledby="menu-item-813685">
+                  <div class="main-menu__content-wrapper">
+                    <div class="main-menu__items">
+                    
+                <ul class="main-menu__lvl2"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/how-to-use-public-transport"><span>How to use public transport overview</span></a></li>
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/how-to-use-public-transport/how-to-catch-a-bus-train-or-tram"><span>How to catch a bus, train or tram</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    <button class="main-menu__mobi-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu-item-816858"><a tabindex="0" href="https://www.adelaidemetro.com.au/how-to-use-public-transport/access-and-disability"><span>Access and disability</span></a></button>
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/how-to-use-public-transport/access-and-disability"><span>Access and disability</span></a>
+                    
+                <ul class="main-menu__lvl3" aria-labelledby="menu-item-816858"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/how-to-use-public-transport/access-and-disability"><span>Access and disability overview</span></a></li>
+                <li>
+                    <a href="https://www.adelaidemetro.com.au/how-to-use-public-transport/access-and-disability/mobility-scooters"><span>Mobility Scooters</span></a>
+                </li>
+                </ul>
+            
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/how-to-use-public-transport/retailers-and-facilities"><span>Find a retailer or facility</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/how-to-use-public-transport/travel-to-school"><span>School travel</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/how-to-use-public-transport/safety-and-security"><span>Safety and security</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/how-to-use-public-transport/taking-items-on-board"><span>Taking items on board </span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/how-to-use-public-transport/park-n-ride"><span>Park 'n' Ride</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/how-to-use-public-transport/public-transport-apps"><span>Public transport apps</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/how-to-use-public-transport/manage-subscription"><span>Alerts and subscriptions</span></a>
+                    
+                </li>
+                </ul>
+            
+                    </div>
+                  </div>
+                </div>
+            
+                    </li>
+            
+                    <li class="">
+                        <button class="main-menu__mobi-btn " aria-haspopup="true" aria-expanded="false" aria-controls="menu-item-813689"><a tabindex="0" href="https://www.adelaidemetro.com.au/about-us"><span>About us</span></a></button>
+                        <div class="no-link" tabindex="0"><span>About us</span></div>
+                        
+                <div class="main-menu__lvl1-content" aria-labelledby="menu-item-813689">
+                  <div class="main-menu__content-wrapper">
+                    <div class="main-menu__items">
+                    
+                <ul class="main-menu__lvl2"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/about-us"><span>About us overview</span></a></li>
+                <li>
+                    <button class="main-menu__mobi-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu-item-813697"><a tabindex="0" href="https://www.adelaidemetro.com.au/about-us/contact"><span>Contact us</span></a></button>
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/about-us/contact"><span>Contact us</span></a>
+                    
+                <ul class="main-menu__lvl3" aria-labelledby="menu-item-813697"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/about-us/contact"><span>Contact us overview</span></a></li>
+                <li>
+                    <a href="https://www.adelaidemetro.com.au/about-us/contact/lost-property"><span>Lost property</span></a>
+                </li>
+                </ul>
+            
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/about-us/news"><span>News</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/about-us/careers"><span>Careers</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    <button class="main-menu__mobi-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu-item-1008036"><a tabindex="0" href="https://www.adelaidemetro.com.au/about-us/rail-care"><span>Rail Care SA</span></a></button>
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/about-us/rail-care"><span>Rail Care SA</span></a>
+                    
+                <ul class="main-menu__lvl3" aria-labelledby="menu-item-1008036"><li class="main-menu__mobi-link"><a href="https://www.adelaidemetro.com.au/about-us/rail-care"><span>Rail Care SA overview</span></a></li>
+                <li>
+                    <a href="https://www.adelaidemetro.com.au/about-us/rail-care/public-art"><span>Public Art</span></a>
+                </li>
+                </ul>
+            
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/about-us/on-time-running"><span>On-time running data</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/about-us/what-we-do"><span>What we do</span></a>
+                    
+                </li>
+                
+            
+                
+                <li>
+                    
+                    <a tabindex="0" href="https://www.adelaidemetro.com.au/about-us/go-green"><span>Go green</span></a>
+                    
+                </li>
+                </ul>
+            
+                    </div>
+                  </div>
+                </div>
+            
+                    </li>
+                 </ul>
+</div>
+
+<!--endnoindex-->
+    
+    <div class="top-page-wrapper">
+        
+
+
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--noindex-->
+<header class="nuevo-header__wrapper">
+    <div class="nuevo-header">
+        
+        <a href="https://www.adelaidemetro.com.au" class="nuevo-header__logo">
+            <img src="https://www.adelaidemetro.com.au/__data/assets/git_bridge/0005/813659/styles/files/adelaide-metro-logo.svg?h=328d605d" alt="Adelaide metro logo" />
+        </a>
+        
+        <div class="nuevo-header__content">
+            <div class="nuevo-header__topbar">
+                <ul class="nuevo-header-icons">
+                    <li class="nuevo-header-icons__item nuevo-header-icons--green">
+                        <a class="nuevo-header-icons__link" href="https://www.adelaidemetro.com.au/routes-and-schedules/timetables?num_ranks=20&f.routeModes|routeMode=3" title="See Bus timetable">
+                            
+                                <img src="https://www.adelaidemetro.com.au/__data/assets/git_bridge/0005/813659/styles/files/green-bus.svg?h=328d605d" alt="Bus icon" />
+                            
+                        </a>
+                    </li>
+                    <li class="nuevo-header-icons__item nuevo-header-icons--blue">
+                        <a class="nuevo-header-icons__link" href="https://www.adelaidemetro.com.au/routes-and-schedules/timetables?num_ranks=20&f.routeModes|routeMode=2" title="See Train timetable">
+                            
+                                <img src="https://www.adelaidemetro.com.au/__data/assets/git_bridge/0005/813659/styles/files/blue-train.svg?h=328d605d" alt="Train icon" />
+                            
+                        </a>
+                    </li>
+                    <li class="nuevo-header-icons__item nuevo-header-icons--red">
+                        <a class="nuevo-header-icons__link" href="https://www.adelaidemetro.com.au/routes-and-schedules/timetables?num_ranks=20&f.routeModes|routeMode=0" title="See Tram timetable">
+                            
+                                <img src="https://www.adelaidemetro.com.au/__data/assets/git_bridge/0005/813659/styles/files/red-tram.svg?h=328d605d" alt="Tram icon" />
+                            
+                        </a>
+                    </li>
+                </ul>
+                
+                <ul class="nuevo-header__links">
+                    
+                </ul>
+                
+                <div class="nuevo-header-search">
+                    <button class="nuevo-header-search__mobi-btn" aria-expanded="false">
+                      <span class="sr-only">Toggle open Search input</span>
+                    </button>
+                    <div class="nuevo-header-search__content">
+                      <form action="https://www.adelaidemetro.com.au/search">
+                        <div class="nuevo-header-search__input-wrapper">
+                          <input id="header-search" type="text" name="query" placeholder="Search" data-clear-control />
+                          <button><span class="sr-only">Submit search</span></button>
+                        </div>
+                        <div id="header-fbac" class="header-autocomplete"></div>
+                      </form>
+                    </div>
+                </div>
+                
+                <div id="nav_cart" style="display: none;">
+                    <a href="https://www.adelaidemetro.com.au/myaccount/metrocard/my-metrocard/cart" class="header-cart-btn" ><span class="sr-only">View cart</span><span id="cart-badge-amount" class="badge badge-round badge-warning"></span></a>
+                </div>
+                
+                <div id="nav_user" class="dropdown d-print-none" style="display: none;">
+                    <button class="border-0 round-button" type="button" data-bs-toggle="dropdown" id="dropdown-options"><span class="h-100 align-text-bottom user-txt">Account</span>
+                    </button>
+                <div id="user-options" class="dropdown-menu dropdown-menu-right mt-2 bg-white collapse" role="menu" aria-labelledby="dropdown-options">
+                    <ul class="user-option__list list-unstyled" role="group">
+                        <li role="menuitem"><div role="separator" class="pl-3 pr-3"><hr></div></li>
+                        <li role="menuitem"><a class="dropdown-item func_logout" href="#"><span class="menu-label">Logout</span></a></li>
+                        <li role="menuitem"><a data-pos="last" class="dropdown-item" href="https://www.adelaidemetro.com.au/tickets-and-fares/metrocard"><span class="menu-label">Help &amp; FAQ</span></a></li>
+                    </ul>
+                </div>
+                </div>
+                
+                <a href="#" id="nav_mc_login" style="display: none;" class="nuevo-header__metrocard-btn">metroCARD login</a>
+                
+                <button class="nuevo-header__hamburger hamburger-toggle" aria-expanded="false">
+                    <span class="sr-only">Toggle open menu</span>
+                </button>
+            </div>
+        
+            <div class="nuevo-header__bottombar">
+              <h1>Get around Adelaide by bus, train and tram</h1>
+            </div>
+        </div>
+    </div>
+</header>
+<!--endnoindex-->
+        
+        
+        
+            <div class="breadcrumb">
+  <div class="container">
+    <div class="row">
+      <span class="sr-only">You are here:</span>
+      <ul class="col-12">
+<li><a href="https://www.adelaidemetro.com.au">Home</a></li><li>
+                <i class="fas fa-angle-right" aria-hidden="true"></i>
+                Developer information
+            </li>        
+      </ul>
+    </div>
+  </div>
+</div>
+        
+        
+        
+    </div>
+</div>
+<!--noindex-->
+<div
+  class="modal fade"
+  id="subscribeToServiceUpdates"
+  tabindex="-1"
+  role="dialog"
+  aria-labelledby="subscribeToServiceUpdatesTitle"
+  aria-hidden="true"
+>
+  <div class="modal-dialog modal-dialog-centered" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="subscribeToServiceUpdatesTitle">
+          Subscribe
+        </h5>
+        <button
+        type="button"
+        class="btn-close"
+        data-bs-dismiss="modal"
+        aria-label="Close">
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="service-disruption-subscribe">
+          <p id="subscribe_msg" class="error"></p>
+            <p style="display: none!important;">Our subscription service is temporarily down for system upgrades. Please check back later to finish subscribing to service updates.</p>
+          <div id="enter-details-section">
+              
+            <form id="subscribe_form">
+              <p id="sendme-text">Select your routes</p>
+
+              <div class="route_inputs_list">
+                <input id="route_id" name="route_id" type="checkbox" />
+                <label for="route_id" id="route_id_label" class="form-label"></label>
+              </div>
+              
+              <!--<div class="sign_up_for_news">
+                <input
+                  id="route_id_promotion"
+                  name="route_id"
+                  type="checkbox"
+                  data-route_id="promotion"
+                  data-route_name="Sign up for Adelaide Metro news"
+                />
+                <label for="route_id_promotion" id="route_id_promotion_label" class="form-label"
+                  >Sign up for Adelaide Metro news</label
+                >
+              </div>-->
+
+              <p>
+                How should we update you?<br />
+                <!--(SMS or email)-->
+                <input
+                  id="subscribe_method_sms"
+                  name="subscribe_method"
+                  type="radio"
+                  value="sms"
+                  checked
+                />
+                <label
+                  for="subscribe_method_sms"
+                  id="subscribe_method_sms_label"
+                  class="form-label"
+                  >SMS</label
+                ><br />
+                <input
+                  id="subscribe_method_email"
+                  name="subscribe_method"
+                  type="radio"
+                  value="email"
+                />
+                <label
+                  for="subscribe_method_email"
+                  id="subscribe_method_email_label"
+                  class="form-label"
+                  >Email</label
+                >
+              </p>
+
+              <p id="subscribe_sms_field_container">
+                <label for="subscribe_sms"
+                  >Mobile</label
+                >
+                <span id="subscribe_sms_field_error" class="error"></span>
+                <input id="subscribe_sms" class="form-control" placeholder="e.g. 0408xxxxxx" maxlength="10" type="tel" />
+              </p>
+
+              <p id="subscribe_email_field_container" style="display: none">
+                <label for="subscribe_email"
+                  >Email</label
+                >
+                <span id="subscribe_email_field_error" class="error"></span>
+                <input id="subscribe_email" class="form-control" placeholder="e.g. username@domain.com" type="email" />
+              </p>
+
+              <p>
+                A confirmation code will be sent for validation.
+              </p>
+              
+              <button
+                id="subscribe-cancel-btn"
+                type="button"
+                class="btn btn-primary subscribe-cancel-btn"
+              >
+                Cancel
+              </button>
+
+              <button
+                id="subscribe-btn"
+                type="button"
+                class="btn btn-primary pull-right"
+              >
+                Submit
+                <i
+                  class="loading fas fa-circle-notch fa-spin"
+                  aria-label="Loading"
+                ></i>
+              </button>
+              
+            </form>
+          </div>
+
+          <p id="subscribe_success_msg" class="success" style="clear: both"></p>
+          <p id="subscribe_sms_error_msg" class="error" style="clear: both"></p>
+          <p
+            id="subscribe_email_error_msg"
+            class="error"
+            style="clear: both"
+          ></p>
+
+          <div id="confirm-sms-section" style="display: none">
+            <!--<h2>Confirm SMS</h2>-->
+            <form id="confirm_sms_form">
+              <p>
+                <label for="subscribe_sms_code" class="form-label">Code</label>
+                <span id="confirm-sms-error" class="error"></span>
+                <input id="subscribe_sms_code" class="form-control" placeholder="e.g. 123456" type="number" />
+              </p>
+              
+              <button
+                id="subscribe-cancel-sms-btn"
+                type="button"
+                class="btn btn-primary subscribe-cancel-btn"
+              >
+                Cancel
+              </button>
+              
+              <button
+                id="subscribe-sms-code-btn"
+                type="button"
+                class="btn btn-primary pull-right"
+              >
+                Subscribe
+                <i
+                  class="loading fas fa-circle-notch fa-spin"
+                  aria-label="Loading"
+                ></i>
+              </button>
+            </form>
+          </div>
+          <p id="confirm-sms-msg" class="success" style="clear: both"></p>
+
+          <div id="confirm-email-section" style="display: none">
+            <!--<h2>Confirm Email</h2>-->
+            <form id="confirm_email_form">
+              <p>
+                <label for="subscribe_email_code" class="form-label">Code</label>
+                <span id="confirm-email-error" class="error"></span>
+                <input id="subscribe_email_code" class="form-control" placeholder="e.g. 123456" type="number" />
+              </p>
+              
+              <button
+                id="subscribe-cancel-email-btn"
+                type="button"
+                class="btn btn-primary subscribe-cancel-btn"
+              >
+                Cancel
+              </button>
+              
+              <button
+                id="subscribe-email-code-btn"
+                type="button"
+                class="btn btn-primary pull-right"
+              >
+                Subscribe
+                <i
+                  class="loading fas fa-circle-notch fa-spin"
+                  aria-label="Loading"
+                ></i>
+              </button>
+            </form>
+          </div>
+          <p id="confirm-email-msg" class="success" style="clear: both"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--/noindex-->    <!-- Header end -->
+    
+    <!-- Body start -->
+    <!-- Page Default PL Start -->
+
+<div class="container page-wrapper">
+    
+  <div class="row flex-nowrap">
+    
+    
+        
+    <main class="main col box-shadowed" role="main" id="main">
+        
+<div id="component_813695">
+<h1>Developer information</h1><p>Adelaide Metro is committed to giving customers choice and easy access to public transport information. We want you to build great tools for our customers.</p><p>With the exception of the piping shrike emblem, images, and other material or devices protected by a trademark and subject to review by the Government of South Australia at all times, the content of this&nbsp;website is licensed under the&nbsp;<a href="http://creativecommons.org/licenses/by/4.0" target="_blank" title="Go to the Creative Commons Website">Creative Commons Australia Attribution License</a>.</p><p>The Government of South Australia requests attribution as &lsquo;Adelaide Metro &ndash; Department for Infrastructure and Transport, South Australia&rsquo;.&nbsp;All other rights are reserved.</p><h2>Data feeds</h2><p>Our data feeds are free to use under the&nbsp;Creative Commons&nbsp;License. We provide transit information in the General Transit Feed Specification (GTFS and GTFS Realtime) format, and access to the Service interface for real-time information (SIRI).</p><h3>GTFS data</h3><p>The GTFS defines a common format for public transport schedules and associated geographic information. GTFS feeds allow public transit agencies to publish their transit data and developers to write applications that consume that data in an interoperable way.</p><p><a href="https://data.sa.gov.au/data/dataset/https-gtfs-adelaidemetro-com-au">Visit Data SA for more information about GTFS</a>.</p><h3>GTFS Realtime</h3><p>While GTFS provides static information about transit data, GTFS Realtime provides real-time&nbsp;transit data, including trips that are currently active, the current vehicle position on the trip, the stops already covered by the vehicle along the trip etc.</p><p>GTFS Realtime feed follows <a href="https://developers.google.com/transit/gtfs-realtime/reference">Google&rsquo;s GTFS Realtime feed specifications</a>.</p><p>The feed has three entities:</p><ol><li>Trip updates<ul><li>Real-time predicted arrival/departure time for stops along the route</li><li>Files available as <a href="https://gtfs.adelaidemetro.com.au/#/gtfsr/get_realtime_trip_updates">protocol buffer and text format</a></li><li>Files updated&nbsp;every 60 seconds</li></ul><p>Visit <a href="https://developers.google.com/transit/gtfs-realtime/guides/trip-updates">Google Transit APIs for trip updates</a> information.</p></li><li>Vehicle Positions<ul><li>Real-time vehicle positioning information along the route</li><li>Files available as <a href="https://gtfs.adelaidemetro.com.au/#/gtfsr">protocol buffer and text format</a></li><li>Files updated every 15 seconds</li></ul></li><li>Passenger Counting&nbsp;&nbsp;on Trams<ul><li>Real-time vehicle passenger counting information along the route</li><li>Files available as <a href="https://gtfs.adelaidemetro.com.au/v2/realtime/vehicle_positions" target="_blank">protocol buffer and text format</a></li><li>Files updated as soon as the tram departs from trams stop.</li></ul></li></ol><p>Visit <a href="https://developers.google.com/transit/gtfs-realtime/guides/vehicle-positions">Google Transit APIs for vehicle positions</a> information.</p><p><a href="https://gtfs.adelaidemetro.com.au/#/gtfsr/download_proto">Adelaide Metro&rsquo;s protocol file</a> uses extension id&nbsp;1999&nbsp;for&nbsp;wheelchair accessibility&nbsp;information.&nbsp;Find out more in the <a href="https://developers.google.com/protocol-buffers/docs/proto">Google protocol buffer proto2</a> documentation.</p><h3>Service disruptions RSS feed</h3><p>Updates for Adelaide Metro services are available via the <a href="https://www.adelaidemetro.com.au/announcements/rss">RSS feed</a>.</p><h3>SIRI</h3><p><a href="https://www.siri.org.uk">Service interface for real-time information</a> (SIRI)&nbsp;is an XML based standard covering a range of real-time and scheduled public transport information. The standard has been adopted by the European standards-setting body&nbsp;<a href="http://www.cen.eu" target="_blank" title="Go to the CEN website">CEN</a>, and is not owned by any one vendor, public transportation agency or operator.</p><h2 data-renderer-start-pos="243" data-local-id="3e0a7f4f4eab"><strong data-renderer-mark="true">Technical Enquires</strong></h2><p data-renderer-start-pos="263" data-local-id="a2959f2a8152"><strong data-renderer-mark="true"> </strong></p><p data-renderer-start-pos="266" data-local-id="bb49678609af">For technical enquiries and feedback, please use the <a href="https://www.adelaidemetro.com.au/about-us/contact">Contact us</a> page and use the following categories.</p><ul><li>Feedback and enquires &gt; Information and communication &gt; Timetables &gt; Real-time information / Timetable information (as required).</li></ul><p data-renderer-start-pos="501" data-local-id="7e6eb5471103"> Please review the Release Notes file in the GTFS Scheduled feed for on-going information about the latest updates.</p>
+</div>
+
+        
+        
+        <form id="form_feedback" class="feedback-form" method="post">
+  <div class="page_useful">
+    <hr />
+    <p id="pageuseful_title">
+      How would you rate your experience on this page?
+    </p>
+
+    <div id="pageuseful" class="pageuseful-stars justify-content-center">
+      <div class="text-center">
+        <div class="rating">
+          <input
+            type="radio"
+            name="pageuseful"
+            value="5"
+            id="pageuseful5"
+          /><label for="pageuseful5"
+            ><i class="far fa-star" aria-hidden="true"></i
+          ></label>
+          <input
+            type="radio"
+            name="pageuseful"
+            value="4"
+            id="pageuseful4"
+          /><label for="pageuseful4"
+            ><i class="far fa-star" aria-hidden="true"></i
+          ></label>
+          <input
+            type="radio"
+            name="pageuseful"
+            value="3"
+            id="pageuseful3"
+          /><label for="pageuseful3"
+            ><i class="far fa-star" aria-hidden="true"></i
+          ></label>
+          <input
+            type="radio"
+            name="pageuseful"
+            value="2"
+            id="pageuseful2"
+          /><label for="pageuseful2"
+            ><i class="far fa-star" aria-hidden="true"></i
+          ></label>
+          <input
+            type="radio"
+            name="pageuseful"
+            value="1"
+            id="pageuseful1"
+          /><label for="pageuseful1"
+            ><i class="far fa-star" aria-hidden="true"></i
+          ></label>
+        </div>
+      </div>
+    </div>
+
+    <div id="pagecomments" class="feedback-form__comments">
+      <label for="comments">
+        <div class="textarea_title">
+          <div class="feedback-form__icon">
+            <i class="fa fa-info-circle" aria-hidden="true"></i>
+          </div>
+          <p>
+            Please do not include any personal information. If you would like to hear back from us, <a  href="">make an enquiry here</a>.
+          </p>
+        </div>
+      </label>
+      <textarea
+        name="comments"
+        title="Comments"
+        cols="54"
+        rows="4"
+        id="comments"
+        class="sq-form-field"
+        placeholder="Leave a comment"
+        maxlength="500"
+      ></textarea>
+      <div class="sq-form-char-count sq-form-char-t"></div>
+      <span class="sq-form-error sq-form-error-t">Please provide a description</span>
+
+      <div class="">
+        <input
+          type="submit"
+          name="form_email_2496_submit"
+          value="Submit"
+          class="sq-form-submit"
+          id="form_email_2496_submit"
+        />
+      </div>
+    </div>
+
+    <div id="thank_you">
+      <p>
+        <b>Thanks for contributing</b> - your feedback helps us improve this
+        website.
+      </p>
+      <p>
+        We don't reply to messages left here. If you need a reply,
+        <a href="">send an enquiry</a> instead.
+      </p>
+    </div>
+  </div>
+</form>
+
+    </main>
+    
+  </div>
+  
+</div>
+    
+<!-- Page Default PL End -->
+    
+    <!-- Body end -->
+    
+    <!-- Footer start -->
+    
+
+
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--noindex-->
+<div class="back-to-top">
+    <a href="#top">Back to top</a>
+</div>
+<footer class="footer">
+    <div class="footer__container">
+        <ul class="footer__social">
+            <li class="footer__social-icon">
+                <a href="https://www.instagram.com/dfit_sa/" title="See us on Instagram">
+                    <svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='35' height='35' viewBox='0 0 35 35'> <defs> <path id='yoagwgyowb' d='M17.512 9.65c-4.348 0-7.855 3.507-7.855 7.855 0 4.348 3.507 7.855 7.855 7.855 4.348 0 7.854-3.507 7.854-7.855 0-4.348-3.506-7.854-7.854-7.854zm0 12.962c-2.81 0-5.106-2.29-5.106-5.107 0-2.816 2.29-5.106 5.106-5.106s5.106 2.29 5.106 5.106c0 2.817-2.296 5.107-5.106 5.107zM27.52 9.329c0 1.019-.82 1.832-1.832 1.832-1.019 0-1.832-.82-1.832-1.832 0-1.011.82-1.832 1.832-1.832 1.011 0 1.832.82 1.832 1.832zm5.202 1.86c-.116-2.454-.677-4.628-2.475-6.42-1.79-1.79-3.965-2.35-6.419-2.474-2.529-.143-10.11-.143-12.64 0-2.447.116-4.62.677-6.418 2.468s-2.352 3.965-2.475 6.419c-.143 2.53-.143 10.11 0 12.64.116 2.454.677 4.627 2.475 6.418 1.798 1.791 3.965 2.352 6.419 2.475 2.529.144 10.11.144 12.64 0 2.453-.116 4.627-.677 6.418-2.475 1.791-1.79 2.352-3.964 2.475-6.418.143-2.53.143-10.104 0-12.633zm-3.268 15.346c-.533 1.34-1.565 2.372-2.912 2.913-2.016.8-6.802.615-9.03.615-2.229 0-7.02.177-9.03-.615-1.34-.534-2.372-1.566-2.912-2.913-.8-2.016-.616-6.801-.616-9.03 0-2.228-.177-7.02.616-9.03.533-1.34 1.565-2.372 2.912-2.912 2.016-.8 6.801-.615 9.03-.615 2.228 0 7.02-.178 9.03.615 1.34.533 2.372 1.565 2.912 2.912.8 2.016.616 6.802.616 9.03 0 2.229.184 7.02-.616 9.03z'/> </defs> <title>See us on Instagram</title> <desc>Instagram logo</desc> <g fill='none' fill-rule='evenodd'> <g transform='translate(-153 -1948)'> <g transform='translate(153 1948)'> <mask id='zxemj000gc' fill='#fff'> <use xlink:href='#yoagwgyowb'/> </mask> <use fill='#000' fill-rule='nonzero' xlink:href='#yoagwgyowb'/> <g fill='#18325C' mask='url(#zxemj000gc)'> <path d='M0 0H35V35H0z'/> </g> </g> </g> </g> </svg>
+                </a>
+            </li>
+            
+            <li class="footer__social-icon">
+                <a href="https://www.facebook.com/AdlMetro" title="See us on Facebook">
+                    <svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='35' height='35' viewBox='0 0 35 35'> <defs> <path id='wns3ns5ajb' d='M32.813 5.469V29.53c0 1.812-1.47 3.282-3.282 3.282h-5.83V20.698h4.142l.595-4.62H23.7v-2.954c0-1.34.37-2.249 2.29-2.249h2.448V6.747c-.424-.055-1.874-.184-3.569-.184-3.527 0-5.947 2.153-5.947 6.11v3.412h-4.156v4.621h4.163v12.107H5.469c-1.812 0-3.282-1.47-3.282-3.282V5.47c0-1.812 1.47-3.282 3.282-3.282H29.53c1.812 0 3.282 1.47 3.282 3.282z' /> </defs> <title>See us on Facebook</title> <desc>Facebook logo</desc> <g fill='none' fill-rule='evenodd'> <g transform='translate(-210 -1948)'> <g transform='translate(210 1948)'> <mask id='jp15q5wh4c' fill='#fff'> <use xlink:href='#wns3ns5ajb' /> </mask> <use fill='#000' fill-rule='nonzero' xlink:href='#wns3ns5ajb' /> <g fill='#18325C' mask='url(#jp15q5wh4c)'> <path d='M0 0H35V35H0z' /> </g> </g> </g> </g> </svg>
+                </a>
+            </li>
+            
+            <li class="footer__social-icon">
+                <a href="https://twitter.com/AdelaideMetroSA" title="See us on X">
+                    <svg width="35" height="35" fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 35 35"> <title>See us on X</title> <desc>X logo</desc> <path d="M20.283 15.21L31.18 2.544H28.6l-9.461 10.997L11.58 2.544H2.865l11.427 16.63L2.865 32.456h2.583l9.991-11.614 7.98 11.614h8.716zm-3.536 4.111l-1.159-1.657-9.21-13.176h3.965l7.434 10.633 1.158 1.657L28.599 30.6h-3.966z" fill="#18325c" /> </svg>
+                </a>
+            </li>
+            
+            <li class="footer__social-icon">
+                <div id="google_translate_element_home"></div>
+        
+                <script type="text/javascript">
+                  function googleTranslateElementInit() {
+                    new google.translate.TranslateElement(
+                      { pageLanguage: "en", autoDisplay: false },
+                      "google_translate_element_home"
+                    );
+                   
+                  }
+        
+                  var googleTranslateScript = document.createElement("script");
+                  googleTranslateScript.type = "text/javascript";
+                  googleTranslateScript.async = true;
+                  googleTranslateScript.src =
+                    "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+                  (
+                    document.getElementsByTagName("head")[0] ||
+                    document.getElementsByTagName("body")[0]
+                  ).appendChild(googleTranslateScript);
+                </script>
+            </li>
+            
+        </ul>
+        <div class="footer__gov">
+            <ul class="gov-logos">
+                <li class="gov-logos__item">
+                    <a href="https://www.sa.gov.au/" title="Visit SA Gov">
+                        <img 
+                                src="https://www.adelaidemetro.com.au/__data/assets/git_bridge/0005/813659/styles/files/logo_sagov_2.png?h=328d605d" 
+                                width="119"
+                                height="27"        
+                                alt="sa.gov.au logo" />
+                        <img 
+                                src="https://www.adelaidemetro.com.au/__data/assets/git_bridge/0005/813659/styles/files/south-australia-logo.svg?h=328d605d" 
+                                width="130"
+                                height="44"        
+                                alt="Premier of South Australia – South Australia logo" />
+                        
+                    </a>
+                </li>
+                
+            </ul>
+            <div class="footer__licence">
+            <p>
+              This website is licensed under a Creative Commons <br />
+              Attribution 3.0 Australia Licence.
+            </p>
+            </div>
+        </div>
+        <ul class="footer-links footer-links--desktop">
+            <li class="footer-links__item"><a href="https://www.adelaidemetro.com.au/about-us/contact">Contact us</a></li>
+<li class="footer-links__item"><a href="https://www.adelaidemetro.com.au/how-to-use-public-transport/my-subscriptions">Manage subscription</a></li>
+<li class="footer-links__item"><a href="https://www.adelaidemetro.com.au/about-us/what-we-do">About us</a></li>
+<li class="footer-links__item"><a href="https://www.adelaidemetro.com.au/copyright-and-privacy">Copyright and privacy</a></li>
+<li class="footer-links__item"><a href="https://www.adelaidemetro.com.au/developer-info">Developer info</a></li>
+<li class="footer-links__item"><a href="https://www.adelaidemetro.com.au/website_accessibility">Web accessibility</a></li>
+        </ul>
+        <ul class="footer-links footer-links--mobile">
+            <li class="footer-links__item"><a href="https://www.adelaidemetro.com.au/about-us/contact">Contact us</a></li>
+<li class="footer-links__item"><a href="https://www.adelaidemetro.com.au/how-to-use-public-transport/my-subscriptions">Manage subscription</a></li>
+<li class="footer-links__item"><a href="https://www.adelaidemetro.com.au/about-us/what-we-do">About us</a></li>
+<li class="footer-links__item"><a href="https://www.adelaidemetro.com.au/copyright-and-privacy">Copyright and privacy</a></li>
+<li class="footer-links__item"><a href="https://www.adelaidemetro.com.au/developer-info">Developer info</a></li>
+<li class="footer-links__item"><a href="https://www.adelaidemetro.com.au/website_accessibility">Web accessibility</a></li>
+        </ul>
+    </div>
+</footer>
+<!--endnoindex-->    <!-- Footer end -->
+    
+    <!-- Footer JS start -->
+    <!-- noindex -->    
+<div id="footer_js" style="display: none !important;">
+    
+
+    <script src="https://www.adelaidemetro.com.au/__data/assets/git_bridge/0005/813659/js/runtime.js?h=328d605d"></script>
+<script src="https://www.adelaidemetro.com.au/__data/assets/git_bridge/0005/813659/js/plugins.js?h=328d605d"></script>
+<script src="https://www.adelaidemetro.com.au/__data/assets/git_bridge/0005/813659/js/main.js?h=328d605d"></script>
+
+    
+    
+    
+    
+    
+    <script src="https://www.adelaidemetro.com.au/__data/assets/git_bridge/0005/813659/externals/Keycloak/js/keycloak.min.js?h=328d605d"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dayjs/1.11.10/dayjs.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dayjs/1.11.10/plugin/duration.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dayjs/1.11.10/locale/en-au.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.7/handlebars.min.js"></script>
+<script type="text/javascript" src="//cdn.jsdelivr.net/npm/@accessible360/accessible-slick@1.0.1/slick/slick.min.js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@tarekraafat/autocomplete.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.inputmask/5.0.7/jquery.inputmask.min.js"></script>
+<script src="https://www.adelaidemetro.com.au/__data/assets/git_bridge/0005/813659/externals/Keycloak/js/keycloak.callback.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.21.0/jquery.validate.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.21.0/additional-methods.min.js"></script>
+
+    
+
+
+</div>
+
+
+
+<!-- endnoindex -->    <!--noindex--><script>
+    window.appData = {
+        'eng': {
+    'entryPoint':           814171,
+    'jsonGateway':          'https://www.adelaidemetro.com.au/_chatbot/decision-tree-chatbot-configuration/web-services/get-item-json',
+    'apiaiGateway':         'https://www.adelaidemetro.com.au/_chatbot/decision-tree-chatbot-configuration/web-services/chatbot-fb-search',
+    'routesGateway':        'https://www.adelaidemetro.com.au/_chatbot/decision-tree-chatbot-configuration/web-services/chatbot-routes-fb-search',
+    'disruptionsGateway':   'https://www.adelaidemetro.com.au/_chatbot/decision-tree-chatbot-configuration/web-services/chatbot-service-disruptions-fb-search',
+    'appName':              'Virtual Assistant',
+    'closeText':            'Close',
+    'repeatCycle':          {
+        'id':   '814203',
+        'text': 'Change subject?'
+        },
+    'myNextServiceEntry':   {
+        'id':   '814183'
+        },
+    
+    'placeholderText':  'Or, try searching for a topic...'
+},
+    };
+</script>
+<div role="form" aria-label="Virtual Assistant">
+    <button aria-controls="chatbot-wrapper" aria-expanded="false" id="chatbot-access" class="chatbot-create chatbot-create--js chatbot-bounce" data-lang="eng">
+        <h6 class="chatbot-create--normal">Hello, need help?</h6>
+        <h6 class="chatbot-create--hover">Virtual Assistant</h6>
+    </button>
+    <span role="img" aria-label="Adelaide Metro logo"></span>
+    <div id="chatbot-wrapper" class="chatbot-wrapper chatbot-wrapper--js" aria-hidden="true"></div>
+</div>
+<!--endnoindex-->    
+    <!-- Footer JS end -->
+
+
+
+</body>
+
+</html>

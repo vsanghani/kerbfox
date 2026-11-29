@@ -2,7 +2,15 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 
-const ALLOWED_NAME = new Set(["src/config/site.ts", "package.json", "README.md", "docs/design.md"]);
+const ALLOWED_NAME = new Set([
+  "src/config/site.ts",
+  "package.json",
+  "README.md",
+  "docs/design.md",
+  "proj-data.Dockerfile",
+  ".github/workflows/ci.yml",
+]);
+const ALLOWED_NAME_PREFIXES = ["notices/", "licences/"];
 const namePattern = new RegExp(["kerb", "fox"].join(""), "i");
 const retiredPattern = new RegExp(
   `${["Suburb", "IQ"].join("")}|${["Aus", "Score"].join("")}|${["hearth", "fire"].join("")}`,
@@ -55,7 +63,9 @@ describe("brand guard", () => {
         continue;
       }
       if (text.includes("\u0000")) continue;
-      if (namePattern.test(text) && !ALLOWED_NAME.has(rel)) offenders.push(rel);
+      const nameAllowed =
+        ALLOWED_NAME.has(rel) || ALLOWED_NAME_PREFIXES.some((prefix) => rel.startsWith(prefix));
+      if (namePattern.test(text) && !nameAllowed) offenders.push(rel);
       if (retiredPattern.test(text)) banned.push(rel);
     }
     expect(offenders).toEqual([]);

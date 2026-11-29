@@ -1,0 +1,187 @@
+---
+swagger: '2.0'
+info:
+  version: v1
+  title: Adelaide Metro GTFS - Realtime API
+  description: This is a BETA release and may be subject to change. 
+    Current vehicle position and trip update (stop time prediction) feeds in GTFS-realtime format for Adelaide Metro.
+  contact:
+    url: https://groups.google.com/forum/#!forum/adelaide-metro-developer-group
+host: gtfs.adelaidemetro.com.au
+basePath: /v1
+consumes:
+  - '*/*'
+tags:
+- name: gtfsr
+  description: Explore current positions and stop updates
+  externalDocs:
+    description: Find out more
+    url: https://developers.google.com/transit/gtfs-realtime
+- name: gtfs
+  description: 
+    On-Demand Timetable
+  externalDocs:
+    description: Find out more
+    url: https://developers.google.com/transit/gtfs/reference
+schemes:
+- https
+paths:
+  /realtime/vehicle_positions:
+    get:
+      tags:
+      - gtfsr
+      summary: protocol buffer file for vehicle positions only, no stop time updates.
+      description: >
+        This is refreshed every 15 seconds.
+      produces:
+      - application/x-google-protobuf
+      consumes: []
+      responses:
+        200:
+          description: successful operation
+          schema:
+            type: file
+
+  /realtime/vehicle_positions/debug:
+    get:
+      tags:
+      - gtfsr
+      summary: text file for vehicle positions only, no stop time updates.
+      produces:
+      - text/plain
+      responses:
+        '200':
+          description: successful operation
+
+  /realtime/trip_updates:
+    get:
+      tags:
+      - gtfsr
+      summary: protocol buffer file for stop time updates only, no vehicle positions.
+      description: stop predictions are refreshed every 60 seconds
+      produces:
+      - application/x-google-protobuf
+      consumes: []
+      responses:
+        200:
+          description: successful operation
+          schema:
+            type: file
+
+  /realtime/trip_updates/debug:
+    get:
+      tags:
+      - gtfsr
+      summary: text file for stop time updates only, no vehicle positions
+      produces:
+      - text/plain
+      responses:
+        '200':
+          description: successful operation
+
+  /realtime/service_alerts:
+    get:
+      tags:
+      - gtfsr
+      summary: protocol buffer file for service alerts only, no stop time updates and vehicle positions.
+      description: >
+        This is refreshed every 5 minutes.
+      produces:
+      - application/x-google-protobuf
+      consumes: []
+      responses:
+        200:
+          description: successful operation
+          schema:
+            type: file
+
+  /realtime/service_alerts/debug:
+    get:
+      tags:
+      - gtfsr
+      summary: text file for service alerts only, no stop time updates and vehicle positions.
+      produces:
+      - text/plain
+      responses:
+        '200':
+          description: successful operation
+
+  /realtime/adelaidemetro_gtfsr.proto:
+    get:
+      tags:
+      - gtfsr
+      summary: Get the protocol buffer definition. 
+      description: The proto definition is intended for developers. It does not change.
+      produces:
+      - text/plain
+      parameters: []
+      consumes: []
+      operationId: 'download_proto'
+      responses:
+        '200':
+          description: Successful operation
+          schema:
+            type: file
+            examples: {}
+
+  /static/latest/version.txt:
+    get:
+      tags:
+      - gtfs
+      summary: latest GTFS timetable version
+      description: Use this to quickly determine if the timetable has changed since last downloaded
+      produces:
+      - application/json
+      responses:
+        '200':
+          description: Successful operation
+
+  /static/latest/google_transit.zip:
+    get:
+      tags:
+      - gtfs
+      summary: latest GTFS timetable in zipped format.
+      produces:
+      - application/octet-stream
+      parameters: []
+      consumes: []
+      operationId: 'download_zip'
+      responses:
+        '200':
+          description: Successful operation
+          schema:
+            type: file
+            content-disposition: "attachment; filename=google_transit.zip"
+            examples: {}
+            
+  /static/{version}/google_transit.zip:
+    get:
+      tags:
+      - gtfs
+      summary: GTFS {version} timetable in zipped format.
+      description: Get the {version} timetable for historical purposes. For example /static/930/google_transit.zip would return version 930
+      parameters: 
+        - in: path
+          name: version
+          schema: 
+            type: String
+          required: true
+          description: Version Id of the GTFS timetable data, between 922 and the current version available from /static/latest/version.txt
+      produces:
+        - application/zip
+      responses:
+        '200':
+          description: Successful operation
+          schema:
+            type: file
+            content-disposition: "attachment; filename=google_transit.zip"
+            examples: {}
+  
+    
+x-amazon-apigateway-request-validators:
+  Validate query string parameters and headers:
+    validateRequestParameters: true
+    validateRequestBody: false
+x-amazon-apigateway-binary-media-types:
+- application/x-google-protobuf
+- text/plain

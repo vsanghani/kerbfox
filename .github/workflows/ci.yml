@@ -34,3 +34,13 @@ jobs:
       - run: ruff check .
       - run: ruff format --check .
       - run: pytest
+
+  proj-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check licence captures
+        working-directory: licences
+        run: sha256sum -c SHA256SUMS
+      - name: Build proj-data image
+        run: docker build -f proj-data.Dockerfile -t kerbfox-proj-data .
