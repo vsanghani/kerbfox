@@ -1,0 +1,3 @@
+notices/** -text
+licences/** -text
+fixtures/golden_reprojection_gda94_to_gda2020.json -text

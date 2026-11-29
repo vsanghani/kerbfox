@@ -10,3 +10,6 @@ src/api/schema.d.ts
 package-lock.json
 backend/.venv
 public/fonts
+notices
+licences
+fixtures/golden_reprojection_gda94_to_gda2020.json

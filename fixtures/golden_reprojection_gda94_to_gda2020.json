@@ -1,0 +1,98 @@
+{
+  "grid": {
+    "name": "au_icsm_GDA94_GDA2020_conformal_and_distortion.tif",
+    "sha256": "89bb9e5c55a714c8925ddc134bf4c191be8df2607b229a05efb778f5f6166ee0",
+    "version": "NAT_DC6",
+    "source_gsb": "GDA94_GDA2020_conformal_and_distortion.gsb",
+    "gsb_last_updated": "2017-11-20",
+    "epsg_transformation": "8447 (GDA94 to GDA2020 (2))",
+    "copyright_tag": "Derived from work by ICSM. Creative Commons Attribution 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "computed_at": "2026-11-06T09:22:00+11:00",
+    "proj_version": "9.8.1",
+    "pyproj_version": "3.8.0",
+    "download_url": "https://raw.githubusercontent.com/OSGeo/PROJ-data/cdab44864a36a9f3c3e90a36637c5d8a86e624c6/au_icsm/au_icsm_GDA94_GDA2020_conformal_and_distortion.tif",
+    "ci_rule": "CI downloads from download_url and must verify sha256 before use; a mismatch or a missing grid fails the job. Not bundled into any image or artifact until Harvey clears the attribution."
+  },
+  "points": [
+    {
+      "id": "sa_school_zones_coromandel_valley_primary_first_vertex",
+      "source": "SA-04 PrimarySchoolZones2025EY",
+      "feature_key": "org_num=104 PRIM Coromandel Valley Primary School",
+      "source_crs": "EPSG:4283",
+      "source_lonlat": [
+        138.659858592,
+        -35.02389461
+      ],
+      "target_crs": "EPSG:7844",
+      "expected_lonlat_gda2020": [
+        138.659866027,
+        -35.02388111
+      ],
+      "note": "First exterior-ring vertex of the published GDA94 polygon, transformed with the pinned ICSM conformal+distortion grid."
+    },
+    {
+      "id": "sa_school_zones_blackwood_high_first_vertex",
+      "source": "SA-04 HighSchoolZones2025EY",
+      "feature_key": "org_num_te=0905 SEC Blackwood High School",
+      "source_crs": "EPSG:4283",
+      "source_lonlat": [
+        138.645716992,
+        -34.987782999
+      ],
+      "target_crs": "EPSG:7844",
+      "expected_lonlat_gda2020": [
+        138.645724505,
+        -34.987769536
+      ],
+      "note": "First exterior-ring vertex of the published GDA94 polygon, transformed with the pinned ICSM conformal+distortion grid."
+    },
+    {
+      "id": "nbn_3ELT-20_first_vertex",
+      "source": "AU-10 NBN footprints fixture",
+      "feature_key": "polygon_id=3ELT-20 footprint=fixed_line area=vic",
+      "source_crs": "EPSG:4283",
+      "source_lonlat": [
+        145.181081,
+        -37.713511
+      ],
+      "target_crs": "EPSG:7844",
+      "expected_lonlat_gda2020": [
+        145.181086902,
+        -37.713497853
+      ],
+      "note": "First exterior-ring vertex from the GDA94 fixture, transformed with the pinned ICSM conformal+distortion grid."
+    },
+    {
+      "id": "nbn_204724_first_vertex",
+      "source": "AU-10 NBN footprints fixture",
+      "feature_key": "polygon_id=204724 footprint=fixed_wireless area=sa",
+      "source_crs": "EPSG:4283",
+      "source_lonlat": [
+        138.532,
+        -34.402
+      ],
+      "target_crs": "EPSG:7844",
+      "expected_lonlat_gda2020": [
+        138.532007608,
+        -34.401986801
+      ],
+      "note": "First exterior-ring vertex from the GDA94 fixture, transformed with the pinned ICSM conformal+distortion grid."
+    },
+    {
+      "id": "nbn_5CPK-04_first_vertex",
+      "source": "AU-10 NBN footprints fixture",
+      "feature_key": "polygon_id=5CPK-04 footprint=fixed_line area=sa",
+      "source_crs": "EPSG:4283",
+      "source_lonlat": [
+        138.6246,
+        -35.029805
+      ],
+      "target_crs": "EPSG:7844",
+      "expected_lonlat_gda2020": [
+        138.624607462,
+        -35.029791522
+      ],
+      "note": "First exterior-ring vertex from the GDA94 fixture, transformed with the pinned ICSM conformal+distortion grid."
+    }
+  ]
+}
