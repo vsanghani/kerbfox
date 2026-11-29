@@ -31,7 +31,7 @@ au_icsm_GDA94_GDA2020_conformal_and_distortion.tif,Intergovernmental Committee o
 
 Notes on the pinned row: the `copyright` field gives ICSM's full name, "Intergovernmental Committee on Surveying and Mapping (ICSM)", which this notice uses. The same CSV lists `au_icsm_README.txt` as "Disclaimed, Public domain".
 
-**Licence evidence:** the dated, unedited captures behind this file are in `licences/` (repo path licences/). Each capture's source URL, capture time (AEDT), sha256 and content type are recorded in `licences/manifest.json`, with a human-readable summary in `licences/SOURCES.md` and checksums in `licences/SHA256SUMS`. The captures themselves are not edited.
+**Licence evidence:** the dated, unedited captures behind this file are in `licences/`. Each capture's source URL, capture time (AEDT), sha256 and content type are recorded in `licences/manifest.json`, with a human-readable summary in `licences/SOURCES.md` and checksums in `licences/SHA256SUMS`. The captures themselves are not edited.
 
 ---
 
